@@ -75,9 +75,7 @@ Built on real YouTube data across **7 topics — 770 creators and 153,051 posts*
 
 ## Connect
 
-- GitHub: [@rawalaayush](https://github.com/rawalaayush)
-- YouTube: [@wonderwagonss](https://youtube.com/@wonderwagonss)
-- Instagram: [@wonder_wagons](https://www.instagram.com/wonder_wagons)
+- LinkedIn: [@aayush_rawal](https://www.linkedin.com/in/aayush-rawal-01ar]
 
 ---
 
