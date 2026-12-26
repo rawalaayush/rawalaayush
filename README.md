@@ -52,7 +52,6 @@ Built on real YouTube data across **7 topics — 770 creators and 153,051 posts*
 
 ## Other projects
 
-- 🎓 **[Campus Event Finder](https://github.com/rawalaayush/Campus-Event-Finder)** — a single-page web app that puts every campus event in one place: search, filter by interest and date, save events, dark/light themes. `HTML` · `CSS` · `JavaScript`
 - ✊ **[Rock Paper Scissors](https://github.com/rawalaayush/Rock-Paper-Scissors)** — a command-line Python game against the bot, with live score tracking. `Python`
 
 ## Tech stack
